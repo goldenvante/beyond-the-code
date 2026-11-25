@@ -1,0 +1,23 @@
+beyond-the-code/
+│
+├── index.html
+│
+├── styles/
+│   ├── main.css
+│   ├── variables.css
+│   ├── layout.css
+│   ├── components.css
+│   └── responsive.css
+│
+├── scripts/
+│   ├── main.js
+│   ├── navigation.js
+│   ├── animations.js
+│   └── interactions.js
+│
+├── assets/
+│   ├── images/
+│   ├── icons/
+│   └── fonts/
+│
+└── README.md
