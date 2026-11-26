@@ -461,6 +461,157 @@ body{
 
 
 
+/* =================================
+   EXPERIMENTS SECTION
+================================= */
+
+.experiments {
+  padding: 120px 10%;
+  background-color: #11151D;
+  overflow: hidden;
+}
+
+.experiments-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.experiments-header {
+  margin-bottom: 65px;
+}
+
+.experiments-header h2 {
+  color: #F3F2EE;
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin: 15px 0;
+}
+
+.experiments-header h2 span {
+  color: #8B7CFF;
+}
+
+.experiments-description {
+  color: #A3A9B7;
+  max-width: 500px;
+  line-height: 1.8;
+}
+
+/* EXPERIMENT AREA */
+
+.experiments-content {
+  position: relative;
+  min-height: 380px;
+  padding: 55px;
+  border: 1px solid #343B49;
+  border-radius: 8px;
+  background:
+    radial-gradient(
+      circle at 80% 20%,
+      rgba(139, 124, 255, 0.09),
+      transparent 35%
+    ),
+    #171D28;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+/* STATUS */
+
+.experiment-intro {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.experiment-indicator {
+  width: 8px;
+  height: 8px;
+  background-color: #57D6B5;
+  border-radius: 50%;
+  box-shadow: 0 0 12px rgba(87, 214, 181, 0.7);
+  animation: indicator-pulse 2s infinite;
+}
+
+.experiment-intro p {
+  color: #A3A9B7;
+  font-size: 0.7rem;
+  letter-spacing: 2px;
+}
+
+/* MAIN MESSAGE */
+
+.experiment-message {
+  position: relative;
+  z-index: 2;
+  max-width: 600px;
+  margin: 65px 0;
+}
+
+.experiment-message h3 {
+  color: #F3F2EE;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 1.2;
+  letter-spacing: -1px;
+}
+
+.experiment-message h3 span {
+  color: #8B7CFF;
+}
+
+.experiment-message p {
+  color: #A3A9B7;
+  max-width: 400px;
+  line-height: 1.8;
+  margin-top: 20px;
+}
+
+/* TAGS */
+
+.experiment-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.experiment-tags span {
+  color: #57D6B5;
+  border: 1px solid #343B49;
+  padding: 9px 13px;
+  border-radius: 3px;
+  font-size: 0.65rem;
+  letter-spacing: 1px;
+  transition: border-color 0.3s ease,
+              color 0.3s ease,
+              transform 0.3s ease;
+}
+
+.experiment-tags span:hover {
+  border-color: #8B7CFF;
+  color: #8B7CFF;
+  transform: translateY(-3px);
+}
+
+/* ANIMATION */
+
+@keyframes indicator-pulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 0.4;
+    transform: scale(0.75);
+  }
+}
+
+
+
+
+
+
 
 
 
@@ -809,6 +960,32 @@ body{
 
   .project-name {
     font-size: 1rem;
+  }
+
+  .experiments {
+    padding: 90px 7%;
+  }
+
+  .experiments-header {
+    margin-bottom: 40px;
+  }
+
+  .experiments-content {
+    min-height: 350px;
+    padding: 28px 22px;
+  }
+
+  .experiment-message {
+    margin: 55px 0;
+  }
+
+  .experiment-tags {
+    gap: 8px;
+  }
+
+  .experiment-tags span {
+    font-size: 0.6rem;
+    padding: 8px 10px;
   }
 
 }
