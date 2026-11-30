@@ -3,21 +3,18 @@ beyond-the-code/
 ├── index.html
 │
 ├── styles/
-│   ├── main.css
-│   ├── variables.css
-│   ├── layout.css
-│   ├── components.css
-│   └── responsive.css
+│   └── main.css
 │
 ├── scripts/
-│   ├── main.js
-│   ├── navigation.js
-│   ├── animations.js
-│   └── interactions.js
+│   └── main.js
 │
 ├── assets/
 │   ├── images/
-│   ├── icons/
-│   └── fonts/
+│   └── icons/
 │
-└── README.md
+└── projects/
+    ├── battleship.html
+    ├── weather-app.html
+    ├── todo-list.html
+    ├── menu-restaurant.html
+    └── sign-page.html

@@ -1,299 +1,478 @@
+
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="Beyond the code - a personal developer portfolio.">
 
-        <title>Beyond the code | Portfolio </title>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        <link rel="stylesheet" href="styles/main.css">
-        <script src="scripts/main.js" defer></script>
-    </head>
+    <meta
+        name="description"
+        content="Beyond the Code — a personal developer portfolio."
+    >
 
-    <body>
+    <title>Beyond the Code | Portfolio</title>
 
-        <!--HEADER-->
-        <header class="site-header">
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
 
-            <a href="#home" class="logo">
-                B/C<span>.</span>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="styles/main.css">
+    <script src="scripts/main.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ==============================
+         HEADER / NAVIGATION
+    =============================== -->
+
+    <header class="site-header">
+
+        <a href="#home" class="logo">
+            B | C<span>.</span>
+        </a>
+
+        <nav class="main-navigation" aria-label="Main navigation">
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experiments">Experiments</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+
+    <!-- ==============================
+         MAIN CONTENT
+    =============================== -->
+
+    <main>
+
+       
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+
+    <div class="hero-layout">
+
+        <div class="hero-content">
+
+            <p class="hero-eyebrow">
+                <span class="hero-status" aria-hidden="true"></span>
+                WELCOME TO THE DIGITAL SPACE
+            </p>
+
+            <h1>
+                Beyond the code<span>.</span>
+            </h1>
+
+            <h2>
+                More than code. A continuous evolution.
+            </h2>
+
+            <p class="hero-description">
+                Exploring, experimenting and building
+                digital experiences through code and creativity.
+            </p>
+
+            <a href="#projects" class="hero-button">
+                Explore the work <span>↗</span>
             </a>
-             
-            <nav class="main-navigation" aria-label="Main navigation">
-                <ul>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#skills">Skills</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#experiments">Experiments</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </nav>
-            
-        </header>
 
-        <main>
+        </div>
 
-            <!--HERO SECTION-->
-            <section class="hero" id="home">
+        <!-- ABSTRACT VISUAL -->
+        <div class="hero-visual" aria-hidden="true">
 
-                <div class="hero-content">
-                    <p class="hero-eyebrow">
-                        WELCOME TO THE DIGITAL SPACE
-                    </p>
+            <div class="hero-orbit orbit-one"></div>
+            <div class="hero-orbit orbit-two"></div>
+            <div class="hero-orbit orbit-three"></div>
 
-                    <h1>
-                        Beyond the code<span>.</span>
-                    </h1>
+            <div class="hero-core">
+                <span>B | C</span>
+            </div>
+
+            <span class="visual-coordinate coordinate-one">
+                01 | EXPLORE
+            </span>
+
+            <span class="visual-coordinate coordinate-two">
+                CREATIVE DEVELOPMENT
+            </span>
+
+            <span class="visual-cross">+</span>
+
+        </div>
+
+    </div>
+
+    <div class="hero-scroll">
+        <span>SCROLL TO EXPLORE</span>
+        <span aria-hidden="true">↓</span>
+    </div>
+
+    <span class="hero-index" aria-hidden="true">
+        PORTFOLIO — 2026
+    </span>
+
+</section>
+
+
+
+        <!-- ABOUT SECTION -->
+
+        <section class="about" id="about">
+
+            <div class="about-container">
+
+                <div class="about-header">
+
+                    <p class="section-label">01 | ABOUT ME</p>
 
                     <h2>
-                        More than code. A continuous evolution.
+                        The developer behind the code<span>.</span>
                     </h2>
 
-                    <p class="hero-description">
-                        Exploring, experimenting and building
-                        digital experiences through code and creativity.
+                </div>
+
+
+                <div class="about-content">
+
+                    <!-- TEXT CONTENT -->
+
+                    <div class="about-text">
+
+                        <div class="about-description">
+                            <p>
+                                My journey is driven by curiosity,
+                                experimentation and the desire to understand
+                                how things work.
+                            </p>
+                        </div>
+
+
+                        <!-- APPROACH -->
+
+                        <div class="about-approach">
+
+                            <p class="approach-label">MY APPROACH</p>
+
+                            <ul>
+                                <li>Explore.</li>
+                                <li>Experiment.</li>
+                                <li>Build.</li>
+                                <li>Evolve.</li>
+                            </ul>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- ABOUT IMAGE -->
+
+                    <div class="about-image">
+
+                        <img
+                            src="assets/images/about-silhouette.png"
+                            alt="A female silhouette facing an abstract light"
+                        >
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SKILLS SECTION -->
+
+        <section class="skills" id="skills">
+
+            <div class="skills-container">
+
+                <div class="skills-header">
+
+                    <p class="section-label">02 | SKILLS</p>
+
+                    <h2>
+                        What I know. What I'm exploring<span>.</span>
+                    </h2>
+
+                </div>
+
+
+                <div class="skills-content">
+
+                    <!-- COMFORTABLE WITH -->
+
+                    <div class="skill-group">
+
+                        <p class="skill-label">COMFORTABLE WITH</p>
+
+                        <div class="skill-list">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>Java</span>
+                            <span>JavaScript</span>
+                            <span>GitHub</span>
+                            <span>VS Code</span>
+                        </div>
+
+                    </div>
+
+
+                    <!-- CURRENTLY EXPLORING -->
+
+                    <div class="skill-group">
+
+                        <p class="skill-label">CURRENTLY EXPLORING</p>
+
+                        <div class="skill-list">
+                            <span>React</span>
+                            <span>C++</span>
+                            <span>SQL</span>
+                            <span>MySQL</span>
+                            <span>Git</span>
+                        </div>
+
+                        <p class="skill-note">
+                            Learning through practice, experimentation
+                            and AI-assisted exploration.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJECTS SECTION -->
+
+        <section class="projects" id="projects">
+
+            <div class="projects-container">
+
+                <div class="projects-header">
+
+                    <p class="section-label">03 | SELECTED WORK</p>
+
+                    <h2>
+                        Things I've built<span>.</span>
+                    </h2>
+
+                    <p class="projects-description">
+                        A collection of experiments and ideas brought
+                        to life through code.
                     </p>
 
-                    <a href="#projects" class="hero-button">
-                        Explore the work
+                </div>
+
+
+                <!-- PROJECT LIST -->
+
+                <div class="projects-list">
+
+                    <a
+                        href="projects/battleship.html"
+                        class="project-item"
+                    >
+                        <span class="project-number">01</span>
+                        <span class="project-name">Battleship</span>
+                        <span class="project-category">GAME</span>
+                        <span class="project-arrow">↗</span>
+                    </a>
+
+
+                    <a
+                        href="projects/weather-app.html"
+                        class="project-item"
+                    >
+                        <span class="project-number">02</span>
+                        <span class="project-name">Weather App</span>
+                        <span class="project-category">APPLICATION</span>
+                        <span class="project-arrow">↗</span>
+                    </a>
+
+
+                    <a
+                        href="projects/todo-list.html"
+                        class="project-item"
+                    >
+                        <span class="project-number">03</span>
+                        <span class="project-name">Todo List</span>
+                        <span class="project-category">APPLICATION</span>
+                        <span class="project-arrow">↗</span>
+                    </a>
+
+
+                    <a href="projects/menu-restaurant.html" class="project-item">
+                        <span class="project-number">04</span>
+                        <span class="project-name">Restaurant Menu</span>
+                        <span class="project-category">WEB PROJECT</span>
+                        <span class="project-arrow">↗</span>
+                    </a>
+
+                    <a
+                        href="projects/sign-page.html"
+                        class="project-item"
+                    >
+                        <span class="project-number">05</span>
+                        <span class="project-name">Sign Page</span>
+                        <span class="project-category">WEB PROJECT</span>
+                        <span class="project-arrow">↗</span>
                     </a>
 
                 </div>
 
-                
+            </div>
+
+        </section>
 
 
-                 <div class="hero-scroll">
+        <!-- EXPERIMENTS SECTION -->
 
-                    <span>SCROLL TO EXPLORE</span>
-                    <span aria-hidden="true">↓</span>
+        <section class="experiments" id="experiments">
 
-             </div>
+            <div class="experiments-container">
 
-            </section>
+                <div class="experiments-header">
 
-            <!-- ABOUT SECTION-->
+                    <p class="section-label">04 | THE PLAYGROUND</p>
 
-            <section class="about" id="about">
+                    <h2>
+                        Curiosity in motion<span>.</span>
+                    </h2>
+
+                    <p class="experiments-description">
+                        A space for ideas, creative coding and things
+                        worth exploring beyond the expected.
+                    </p>
+
+                </div>
 
 
-                <div class="about-container">
+                <!-- EXPERIMENT AREA -->
 
-                    <div class="about-header">
-                        <p class="section-label">01 | ABOUT ME</p>
+                <div class="experiments-content">
 
+                    <div class="experiment-intro">
 
-                        <h2>
-                            The developer behind the code<span>.</span>
-                        </h2>
+                        <span class="experiment-indicator"></span>
+
+                        <p>ALWAYS EXPLORING. NEVER FINISHED.</p>
+
                     </div>
 
-                   <div class="about-content">
 
-    <!-- TEXT CONTENT -->
-    <div class="about-text">
+                    <div class="experiment-message">
 
-        <div class="about-description">
-            <p>
-                My journey is driven by curiosity,
-                experimentation and the desire to understand
-                how things work.
+                        <h3>
+                            Not everything needs
+                            to become a project<span>.</span>
+                        </h3>
+
+                        <p>
+                            Some ideas are simply meant to be explored.
+                            This is where experimentation begins.
+                        </p>
+
+                    </div>
+
+
+                    <div class="experiment-tags">
+                        <span>CSS MOTION</span>
+                        <span>INTERACTIVE IDEAS</span>
+                        <span>JAVASCRIPT</span>
+                        <span>CREATIVE CODING</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+
+        <section class="contact" id="contact">
+
+            <div class="contact-container">
+
+                <p class="section-label">05 | GET IN TOUCH</p>
+
+                <div class="contact-content">
+
+                    <h2>
+                        Have an idea?
+                        <span>Let's connect.</span>
+                    </h2>
+
+                    <p class="contact-description">
+                        I'm always open to new ideas, meaningful conversations
+                        and opportunities to keep learning and creating.
+                    </p>
+
+                    <a
+                        href="mailto:mafer98x@outlook.com"
+                        class="contact-email"
+                    >
+                        mafer98x@outlook.com
+                        <span>↗</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ==============================
+         FOOTER
+    =============================== -->
+
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+            <a href="#home" class="footer-logo">
+                B | C<span>.</span>
+            </a>
+
+            <p class="footer-copy">
+                Designed & built with curiosity.
             </p>
-        </div>
 
-        <div class="about-approach">
-
-            <p class="approach-label">MY APPROACH</p>
-
-            <ul>
-                <li>Explore.</li>
-                <li>Experiment.</li>
-                <li>Build.</li>
-                <li>Evolve.</li>
-            </ul>
+            <a href="#home" class="back-to-top">
+                BACK TO TOP ↑
+            </a>
 
         </div>
 
-    </div>
 
-     <!-- IMAGE -->
-
-
-        <div class="about-image">
-        <img
-            src="assets/images/about-silhouette.png"
-            alt="A female silhouette facing an abstract light">
-                 </div>
-
-                </div>
-
-                </div>
-
-            </section>
-
-
-
-                <!-- SKILLS SECTION -->
-
-<section class="skills" id="skills">
-
-    <div class="skills-container">
-
-        <div class="skills-header">
-            <p class="section-label">02 | SKILLS</p>
-
-            <h2>
-                What I know. What I'm exploring<span>.</span>
-            </h2>
-        </div>
-
-        <div class="skills-content">
-
-            <div class="skill-group">
-                <p class="skill-label">COMFORTABLE WITH</p>
-
-                <div class="skill-list">
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>Java</span>
-                    <span>JavaScript</span>
-                    <span>GitHub</span>
-                    <span>VS Code</span>
-                </div>
-            </div>
-
-            <div class="skill-group">
-                <p class="skill-label">CURRENTLY EXPLORING</p>
-
-                <div class="skill-list">
-                    
-                    <span>React</span>
-                    <span>C++</span>
-                    <span>SQL</span>
-                    <span>MySQL</span>
-                    <span>Git</span>
-                    
-                </div>
-
-                <p class="skill-note">
-                    Learning through practice, experimentation
-                    and AI-assisted exploration.
-                </p>
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-        <!--PROJECTS SECTION-->
-
-        
-
-
-<section class="projects" id="projects">
-  <div class="projects-container">
-
-    <div class="projects-header">
-      <p class="section-label">03 | SELECTED WORK</p>
-      <h2>Things I've built<span>.</span></h2>
-      <p class="projects-description">
-        A collection of experiments and ideas brought to life through code.
-      </p>
-    </div>
-
-    <div class="projects-list">
-
-      <a href="projects/battleship.html" class="project-item">
-        <span class="project-number">01</span>
-        <span class="project-name">Battleship</span>
-        <span class="project-category">GAME</span>
-        <span class="project-arrow">↗</span>
-      </a>
-
-      <a href="projects/weather-app.html" class="project-item">
-        <span class="project-number">02</span>
-        <span class="project-name">Weather App</span>
-        <span class="project-category">APPLICATION</span>
-        <span class="project-arrow">↗</span>
-      </a>
-
-      <a href="projects/todo-list.html" class="project-item">
-        <span class="project-number">03</span>
-        <span class="project-name">Todo List</span>
-        <span class="project-category">APPLICATION</span>
-        <span class="project-arrow">↗</span>
-      </a>
-
-      <a href="projects/menu-restaurant.html" class="project-item">
-        <span class="project-number">04</span>
-        <span class="project-name">Restaurant Menu</span>
-        <span class="project-category">WEB PROJECT</span>
-        <span class="project-arrow">↗</span>
-      </a>
-
-      <a href="projects/sign-page.html" class="project-item">
-        <span class="project-number">05</span>
-        <span class="project-name">Sign Page</span>
-        <span class="project-category">WEB PROJECT</span>
-        <span class="project-arrow">↗</span>
-      </a>
-
-    </div>
-  </div>
-</section>
-
-
-<!-- EXPERIMENTS SECTION -->
-<section class="experiments" id="experiments">
-  <div class="experiments-container">
-
-    <div class="experiments-header">
-      <p class="section-label">04 | THE PLAYGROUND</p>
-
-      <h2>Curiosity in motion<span>.</span></h2>
-
-      <p class="experiments-description">
-        A space for ideas, creative coding and things
-        worth exploring beyond the expected.
-      </p>
-    </div>
-
-    <div class="experiments-content">
-
-      <div class="experiment-intro">
-        <span class="experiment-indicator"></span>
-        <p>ALWAYS EXPLORING. NEVER FINISHED.</p>
-      </div>
-
-      <div class="experiment-message">
-        <h3>
-          Not everything needs
-          to become a project<span>.</span>
-        </h3>
-
-        <p>
-          Some ideas are simply meant to be explored.
-          This is where experimentation begins.
+        <p class="footer-bottom">
+            © 2026 BEYOND THE CODE. ALL RIGHTS RESERVED.
         </p>
-      </div>
 
-      <div class="experiment-tags">
-        <span>CSS MOTION</span>
-        <span>INTERACTIVE IDEAS</span>
-        <span>JAVASCRIPT</span>
-        <span>CREATIVE CODING</span>
-      </div>
+    </footer>
 
-    </div>
+</body>
 
-  </div>
-</section>
-
-
-        </main>
-    </body>
 </html>
