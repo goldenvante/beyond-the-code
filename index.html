@@ -8,12 +8,28 @@
 
     <meta
         name="description"
-        content="Beyond the Code — a personal developer portfolio."
+        content="Beyond the Code — Portfolio de Fernanda, desarrolladora web. Especializada en HTML, CSS y JavaScript. Proyectos creativos y aplicaciones interactivas."
     >
+
+    <meta name="author" content="Marifer Alvarado">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://maferdevs.github.io/beyond-the-code/">
+    <meta property="og:title" content="Beyond the Code | Portfolio de Fernanda">
+    <meta property="og:description" content="Desarrolladora web especializada en HTML, CSS y JavaScript. Explorando, experimentando y construyendo experiencias digitales.">
+    <meta property="og:image" content="https://maferdevs.github.io/beyond-the-code/assets/images/og-preview.png">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Beyond the Code | Portfolio de Fernanda">
+    <meta name="twitter:description" content="Desarrolladora web especializada en HTML, CSS y JavaScript.">
+    <meta name="twitter:image" content="https://maferdevs.github.io/beyond-the-code/assets/images/og-preview.png">
+
+    <link rel="canonical" href="https://maferdevs.github.io/beyond-the-code/">
 
     <title>Beyond the Code | Portfolio</title>
 
     <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+    <link rel="manifest" href="manifest.json">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -28,6 +44,9 @@
 
 <body>
 
+    <!-- SKIP TO CONTENT -->
+    <a href="#main-content" class="skip-link">Saltar al contenido</a>
+
     <!-- ==============================
          HEADER / NAVIGATION
     =============================== -->
@@ -40,7 +59,7 @@
 
         <nav class="main-navigation" aria-label="Main navigation">
             <ul>
-                <li><a href="#about">About</a></li>
+                <li><a href="about.html">About</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#experiments">Experiments</a></li>
@@ -55,7 +74,7 @@
          MAIN CONTENT
     =============================== -->
 
-    <main>
+    <main id="main-content">
 
        
 <!-- HERO SECTION -->
@@ -143,7 +162,6 @@
 
                 </div>
 
-
                 <div class="about-content">
 
                     <!-- TEXT CONTENT -->
@@ -152,39 +170,98 @@
 
                         <div class="about-description">
                             <p>
-                                My journey is driven by curiosity,
-                                experimentation and the desire to understand
-                                how things work.
+                                Soy desarrolladora web frontend con foco en crear
+                                experiencias digitales limpias, funcionales y con
+                                atención al detalle. Mi camino comenzó con la curiosidad
+                                por entender cómo funcionan las cosas y se convirtió en
+                                la pasión por construir soluciones con código.
+                            </p>
+                            <p>
+                                Especializada en HTML, CSS y JavaScript, con énfasis
+                                en diseño responsivo, accesibilidad y lógica de
+                                aplicación. Siempre estoy aprendiendo nuevas
+                                tecnologías y aplicando lo aprendido en proyectos
+                                reales.
                             </p>
                         </div>
 
+                        <!-- APPROACH + PROFILE IMAGE -->
 
-                        <!-- APPROACH -->
+                        <div class="approach-and-image">
 
-                        <div class="about-approach">
+                            <div class="about-approach">
 
-                            <p class="approach-label">MY APPROACH</p>
+                                <p class="approach-label">MY APPROACH</p>
 
-                            <ul>
-                                <li>Explore.</li>
-                                <li>Experiment.</li>
-                                <li>Build.</li>
-                                <li>Evolve.</li>
+                                <ul>
+                                    <li>Explore.</li>
+                                    <li>Experiment.</li>
+                                    <li>Build.</li>
+                                    <li>Evolve.</li>
+                                </ul>
+
+                            </div>
+
+                            <!-- PROFILE IMAGE -->
+
+                            <div class="about-image">
+
+                                <img
+                                    src="assets/images/about-silhouette.png"
+                                    alt="A female silhouette facing an abstract light"
+                                >
+
+                            </div>
+
+                        </div>
+
+                        <!-- EDUCATION -->
+
+                        <div class="about-education">
+
+                            <p class="approach-label">EDUCACIÓN</p>
+
+                            <ul class="timeline">
+                                <li>
+                                    <span class="date">2026</span>
+                                    <h3>The Odin Project</h3>
+                                    <p>Full Stack JavaScript — Currículum de desarrollo web con énfasis en HTML, CSS, JavaScript, Node.js y bases de datos.</p>
+                                </li>
+                                <li>
+                                    <span class="date">2023-2026</span>
+                                    <h3>Ingeniería en Desarrollo de Software y redes</h3>
+                                    <p>Universidad del valle de México.</p>
+                                </li>
                             </ul>
 
                         </div>
 
-                    </div>
+                        <!-- EXPERIENCE -->
 
+                        <div class="about-experience">
 
-                    <!-- ABOUT IMAGE -->
+                            <p class="approach-label">EXPERIENCIA</p>
 
-                    <div class="about-image">
+                            <ul class="timeline">
+                                <li>
+                                    <span class="date">Presente</span>
+                                    <h3>Desarrolladora Frontend (Proyectos Personales)</h3>
+                                    <p>Diseño y desarrollo de interfaces web interactivas, aplicaciones y juegos basados en el navegador usando HTML, CSS y JavaScript.</p>
+                                </li>
+                                <li>
+                                    <span class="date">2026</span>
+                                    <h3>Proyectos Colaborativos — The Odin Project</h3>
+                                    <p>Participación en proyectos grupales enfocados en control de versiones con Git, trabajo en equipo y despliegue en GitHub Pages.</p>
+                                </li>
+                            </ul>
 
-                        <img
-                            src="assets/images/about-silhouette.png"
-                            alt="A female silhouette facing an abstract light"
-                        >
+                        </div>
+
+                        <!-- CV DOWNLOAD -->
+
+                        <a href="assets/cv.pdf" class="cv-button" download>
+                            Descargar CV <span>↓</span>
+                        </a>
 
                     </div>
 
@@ -282,6 +359,15 @@
                 </div>
 
 
+                <!-- PROJECT FILTERS -->
+
+                <div class="project-filters">
+                    <button type="button" class="filter-btn active" data-filter="all">Todos</button>
+                    <button type="button" class="filter-btn" data-filter="game">Game</button>
+                    <button type="button" class="filter-btn" data-filter="application">Application</button>
+                    <button type="button" class="filter-btn" data-filter="web-project">Web Project</button>
+                </div>
+
                 <!-- PROJECT LIST -->
 
                 <div class="projects-list">
@@ -289,6 +375,7 @@
                     <a
                         href="projects/battleship.html"
                         class="project-item"
+                        data-category="game"
                     >
                         <span class="project-number">01</span>
                         <span class="project-name">Battleship</span>
@@ -300,6 +387,7 @@
                     <a
                         href="projects/weather-app.html"
                         class="project-item"
+                        data-category="application"
                     >
                         <span class="project-number">02</span>
                         <span class="project-name">Weather App</span>
@@ -311,6 +399,7 @@
                     <a
                         href="projects/todo-list.html"
                         class="project-item"
+                        data-category="application"
                     >
                         <span class="project-number">03</span>
                         <span class="project-name">Todo List</span>
@@ -319,7 +408,7 @@
                     </a>
 
 
-                    <a href="projects/menu-restaurant.html" class="project-item">
+                    <a href="projects/menu-restaurant.html" class="project-item" data-category="web-project">
                         <span class="project-number">04</span>
                         <span class="project-name">Restaurant Menu</span>
                         <span class="project-category">WEB PROJECT</span>
@@ -329,6 +418,7 @@
                     <a
                         href="projects/sign-page.html"
                         class="project-item"
+                        data-category="web-project"
                     >
                         <span class="project-number">05</span>
                         <span class="project-name">Sign Page</span>
@@ -427,13 +517,67 @@
                         and opportunities to keep learning and creating.
                     </p>
 
-                    <a
-                        href="mailto:mafer98x@outlook.com"
-                        class="contact-email"
+                    <form
+                        action="https://formspree.io/f/mbgonlkn"
+                        method="POST"
+                        class="contact-form"
                     >
-                        mafer98x@outlook.com
-                        <span>↗</span>
-                    </a>
+                        <div class="form-group">
+                            <label for="contact-name">Nombre completo</label>
+                            <input
+                                type="text"
+                                id="contact-name"
+                                name="name"
+                                placeholder="Tu nombre completo"
+                                required
+                                aria-required="true"
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-email">Dirección de correo electrónico</label>
+                            <input
+                                type="email"
+                                id="contact-email"
+                                name="email"
+                                placeholder="tu@correo.com"
+                                required
+                                aria-required="true"
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-message">Tu mensaje</label>
+                            <textarea
+                                id="contact-message"
+                                name="message"
+                                rows="5"
+                                placeholder="Cuéntame sobre tu proyecto o idea"
+                                required
+                                aria-required="true"
+                            ></textarea>
+                        </div>
+
+                        <button type="submit" class="contact-button" aria-label="Enviar mensaje de contacto">
+                            Enviar mensaje
+                        </button>
+                    </form>
+
+                    <div class="social-links">
+                        <a href="https://github.com/goldenvante" class="social-icon" aria-label="GitHub">
+                            <img src="assets/icons/github (1).png" alt="GitHub">
+                        </a>
+                        <a href="https://linkedin.com/in/maferdevs" class="social-icon" aria-label="LinkedIn">
+                            <img src="assets/icons/linkedin.png" alt="LinkedIn">
+                        </a>
+                        <a
+                            href="mailto:mafer98x@outlook.com"
+                            class="social-icon"
+                            aria-label="Email"
+                        >
+                            <img src="assets/icons/email.png" alt="Email">
+                        </a>
+                    </div>
 
                 </div>
 

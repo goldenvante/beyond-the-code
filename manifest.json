@@ -1,0 +1,18 @@
+{
+  "name": "Beyond the Code — Portfolio de Fernanda",
+  "short_name": "Beyond the Code",
+  "description": "Portfolio de Fernanda, desarrolladora web especializada en HTML, CSS y JavaScript.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#11151D",
+  "theme_color": "#8B7CFF",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "assets/icons/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

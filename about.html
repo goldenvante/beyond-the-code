@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sobre mí — Fernanda, desarrolladora web. Conoce mi formación, experiencia y habilidades en Beyond the Code Portfolio.">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://maferdevs.github.io/beyond-the-code/about.html">
+  <meta property="og:title" content="Sobre mí | Beyond the Code">
+  <meta property="og:description" content="Conoce a Fernanda, desarrolladora web especializada en HTML, CSS y JavaScript.">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Sobre mí | Beyond the Code">
+  <meta name="twitter:description" content="Conoce a Fernanda, desarrolladora web especializada en HTML, CSS y JavaScript.">
+
+  <title>Sobre mí | Beyond the Code</title>
+
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="manifest" href="manifest.json">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <style>
+    html {
+      background-color: #11151D !important;
+    }
+    body {
+      background-color: transparent !important;
+    }
+    #about {
+      background-color: transparent !important;
+      padding-top: 60px;
+      padding-bottom: 100px;
+    }
+
+    .about-container {
+      position: relative;
+      z-index: 10;
+    }
+
+    .about-content-card {
+      background: rgba(23, 29, 40, 0.85);
+      backdrop-filter: blur(10px);
+      border: 1px solid var(--color-border);
+      border-radius: 12px;
+      padding: 40px;
+      margin-bottom: 0;
+      grid-column: 1 / -1;
+      max-width: none;
+      width: 100%;
+    }
+
+    .about-content-card h2 {
+      text-align: center;
+    }
+
+    .about-content-card .section-label {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    /* APPROACH + IMAGE LAYOUT */
+    .approach-and-image {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: start;
+      margin-top: 20px;
+    }
+
+    /* IMAGEN DE PERFIL */
+    .about-image {
+      position: relative;
+      z-index: 5;
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+      padding-top: 20px;
+    }
+
+    .about-image img {
+      width: 300px;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 50%;
+      opacity: 0.55;
+      filter: grayscale(0.35) contrast(1.1);
+      mix-blend-mode: screen;
+      box-shadow:
+        0 0 40px rgba(139, 124, 255, 0.25),
+        0 0 80px rgba(87, 214, 181, 0.15);
+      transform: scale(0.95);
+      animation: moon-drift 10s ease-in-out infinite;
+    }
+
+    /* Efecto luna */
+    .about-image img::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      mask-image: radial-gradient(circle at 30% 30%, black 45%, transparent 65%);
+      -webkit-mask-image: radial-gradient(circle at 30% 30%, black 45%, transparent 65%);
+    }
+
+    /* DESVANECIMIENTO PARTE SUPERIOR */
+    .about-image::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      background: linear-gradient(to bottom, transparent, #11151D);
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    @keyframes moon-drift {
+      0%, 100% {
+        transform: scale(0.95) translateY(0);
+        opacity: 0.55;
+      }
+      50% {
+        transform: scale(1.02) translateY(-10px);
+        opacity: 0.65;
+      }
+    }
+  </style>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="styles/main.css">
+  <script src="scripts/main.js" defer></script>
+</head>
+
+<body>
+
+  <!-- FONDO ONDAS CONCÉNTRICAS -->
+  <div class="bg-waves" aria-hidden="true">
+    <div class="wave"></div>
+    <div class="wave"></div>
+    <div class="wave"></div>
+    <div class="wave"></div>
+    <div class="wave"></div>
+    <div class="wave"></div>
+    <div class="wave"></div>
+    <div class="wave"></div>
+  </div>
+
+  <!-- SKIP TO CONTENT -->
+  <a href="#main-content" class="skip-link">Saltar al contenido</a>
+
+  <!-- HEADER / NAVIGATION -->
+  <header class="site-header">
+    <a href="index.html" class="logo">B | C<span>.</span></a>
+
+    <nav class="main-navigation" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main id="main-content" class="project-detail">
+
+    <!-- ABOUT HERO -->
+    <section class="about" id="about">
+
+      <div class="about-container">
+
+        <div class="about-header">
+          <p class="section-label">01 | ABOUT ME</p>
+          <h2>
+            The developer behind the code<span>.</span>
+          </h2>
+        </div>
+
+        <div class="about-content">
+
+          <div class="about-content-card">
+
+          <!-- TEXT CONTENT -->
+          <div class="about-text">
+
+            <div class="about-description">
+              <p>
+                Soy desarrolladora web frontend con foco en crear experiencias
+                digitales limpias, funcionales y con atención al detalle. Mi
+                camino comenzó con la curiosidad por entender cómo funcionan
+                las cosas y se convirtió en la pasión por construir soluciones
+                con código.
+              </p>
+              <p>
+                Especializada en HTML, CSS y JavaScript, con énfasis en diseño
+                responsivo, accesibilidad y lógica de aplicación. Siempre estoy
+                aprendiendo nuevas tecnologías y aplicando lo aprendido en
+                proyectos reales.
+              </p>
+            </div>
+
+            <!-- APPROACH + PROFILE IMAGE -->
+            <div class="approach-and-image">
+
+              <!-- APPROACH -->
+              <div class="about-approach">
+                <p class="approach-label">MY APPROACH</p>
+                <ul>
+                  <li>Explore.</li>
+                  <li>Experiment.</li>
+                  <li>Build.</li>
+                  <li>Evolve.</li>
+                </ul>
+              </div>
+
+              <!-- PROFILE IMAGE -->
+              <div class="about-image" style="grid-column: auto;">
+                <img
+                  src="assets/images/about-silhouette.png"
+                  alt="A female silhouette facing an abstract light"
+                >
+              </div>
+
+            </div>
+
+            <!-- EDUCATION -->
+            <div class="about-education">
+              <p class="approach-label">EDUCACIÓN</p>
+              <ul class="timeline">
+                <li>
+                  <span class="date">2026</span>
+                  <h3>The Odin Project</h3>
+                  <p>Full Stack JavaScript — Currículum de desarrollo web con énfasis en HTML, CSS, JavaScript, Node.js y bases de datos.</p>
+                </li>
+                <li>
+                  <span class="date">2025</span>
+                  <h3>Fundamentos de Programación</h3>
+                  <p>Introducción a la lógica de programación y resolución de problemas con código.</p>
+                </li>
+              </ul>
+            </div>
+
+            <!-- EXPERIENCE -->
+            <div class="about-experience">
+              <p class="approach-label">EXPERIENCIA</p>
+              <ul class="timeline">
+                <li>
+                  <span class="date">Presente</span>
+                  <h3>Desarrolladora Frontend (Proyectos Personales)</h3>
+                  <p>Diseño y desarrollo de interfaces web interactivas, aplicaciones y juegos basados en el navegador usando HTML, CSS y JavaScript.</p>
+                </li>
+                <li>
+                  <span class="date">2025</span>
+                  <h3>Proyectos Colaborativos — The Odin Project</h3>
+                  <p>Participación en proyectos grupales enfocados en control de versiones con Git, trabajo en equipo y despliegue en GitHub Pages.</p>
+                </li>
+              </ul>
+            </div>
+
+            <!-- SKILLS -->
+            <div class="about-skills">
+              <p class="approach-label">HABILIDADES</p>
+              <div class="skill-list">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>Git & GitHub</span>
+                <span>Responsive Design</span>
+                <span>Accesibilidad (a11y)</span>
+                <span>VS Code</span>
+                <span>Node.js (básico)</span>
+              </div>
+            </div>
+
+            <!-- CV DOWNLOAD -->
+            <a href="assets/cv.pdf" class="cv-button" download>
+              Descargar CV <span>↓</span>
+            </a>
+
+          </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <a href="index.html" class="footer-logo">B | C<span>.</span></a>
+      <p class="footer-copy">Designed & built with curiosity.</p>
+      <a href="index.html" class="back-to-top">BACK TO TOP ↑</a>
+    </div>
+    <p class="footer-bottom">© 2026 BEYOND THE CODE. ALL RIGHTS RESERVED.</p>
+  </footer>
+
+</body>
+
+</html>
