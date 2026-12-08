@@ -1836,15 +1836,9 @@ a {
     margin: 40px 0 0;
 }
 
-/* Animaciones de entrada para elementos de proyecto (se activan con .reveal.is-visible) */
-.project-intro h1,
-.project-summary,
-.project-information h2,
-.project-process-header h2,
-.project-reflection h2 {
-    opacity: 0;
-}
-
+/* Animaciones de entrada para elementos de proyecto (se activan con .reveal.is-visible).
+   El ocultado inicial lo aporta la clase .reveal que añade el JS; sin JS o con
+   prefers-reduced-motion el contenido permanece visible. */
 .project-intro h1.reveal.is-visible,
 .project-summary.reveal.is-visible,
 .project-information h2.reveal.is-visible,
@@ -2551,7 +2545,208 @@ a {
 
 
 /* =========================================
-   14. ACCESSIBILITY
+   14. MICRO-INTERACTIONS
+========================================= */
+
+/* --- Project preview --- */
+
+.project-preview {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 320px;
+    aspect-ratio: 4 / 3;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid rgba(139, 124, 255, 0.35);
+    background-color: var(--color-surface);
+    box-shadow:
+        0 26px 70px rgba(0, 0, 0, 0.5),
+        0 0 0 1px rgba(255, 255, 255, 0.03) inset;
+    opacity: 0;
+    scale: 0.94;
+    translate: var(--preview-x, -999px) var(--preview-y, -999px);
+    transition: opacity 180ms ease,
+                scale 300ms cubic-bezier(0.22, 1, 0.36, 1);
+    pointer-events: none;
+    z-index: 90;
+    will-change: translate, scale, opacity;
+}
+
+.project-preview.is-visible {
+    opacity: 1;
+    scale: 1;
+}
+
+/* Sin soporte para translate/scale, el preview simplemente no aparece. */
+
+@supports not (translate: 0px) {
+    .project-preview {
+        display: none;
+    }
+}
+
+.project-preview img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.project-preview::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(17, 21, 29, 0.85),
+        transparent 52%
+    );
+    pointer-events: none;
+}
+
+.project-preview-meta {
+    position: absolute;
+    left: 16px;
+    right: 16px;
+    bottom: 14px;
+    z-index: 1;
+    color: var(--color-text);
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    opacity: 0;
+    translate: 0 6px;
+    transition: opacity 200ms ease 60ms,
+                translate 240ms ease 60ms;
+}
+
+.project-preview.is-visible .project-preview-meta {
+    opacity: 1;
+    translate: 0 0;
+}
+
+/* Atenúa las filas que no están siendo previsualizadas. */
+
+.projects-list.is-previewing .project-item {
+    filter: brightness(0.55);
+    transition: filter 220ms ease;
+}
+
+.projects-list.is-previewing .project-item.is-previewed {
+    filter: brightness(1);
+}
+
+/* --- Magnetic targets --- */
+
+.magnetic {
+    transition: translate 420ms cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: translate;
+}
+
+.magnetic.is-pulling {
+    transition-duration: 0ms;
+}
+
+/* --- Chapter rail --- */
+
+.chapter-rail {
+    position: fixed;
+    top: 50%;
+    right: 26px;
+    translate: 0 -50%;
+    z-index: 50;
+    padding: 6px 0;
+}
+
+.chapter-rail ol {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 14px;
+    list-style: none;
+}
+
+.chapter-link {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+    padding: 4px 0;
+    text-decoration: none;
+    outline: none;
+    pointer-events: none;
+}
+
+.chapter-label {
+    color: var(--color-muted);
+    font-family: var(--font-mono);
+    font-size: 0.6rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    opacity: 0;
+    translate: 6px 0;
+    transition: opacity 220ms ease,
+                translate 220ms ease,
+                color 220ms ease;
+}
+
+.chapter-dot {
+    display: block;
+    width: 16px;
+    height: 1px;
+    background-color: var(--color-border);
+    pointer-events: auto;
+    transition: width 300ms cubic-bezier(0.22, 1, 0.36, 1),
+                background-color 220ms ease,
+                box-shadow 220ms ease;
+}
+
+.chapter-link:hover .chapter-label,
+.chapter-link:focus-visible .chapter-label,
+.chapter-link.is-active .chapter-label {
+    opacity: 1;
+    translate: 0 0;
+}
+
+.chapter-link:hover .chapter-dot,
+.chapter-link:focus-visible .chapter-dot,
+.chapter-link.is-active .chapter-dot {
+    width: 34px;
+    background-color: var(--color-mint);
+}
+
+.chapter-link.is-active .chapter-dot {
+    box-shadow: 0 0 12px rgba(87, 214, 181, 0.6);
+}
+
+.chapter-link.is-active .chapter-label {
+    color: var(--color-mint);
+}
+
+.chapter-link:focus-visible .chapter-dot {
+    outline: 2px solid var(--color-mint);
+    outline-offset: 4px;
+}
+
+@media (max-width: 900px) {
+    .chapter-rail {
+        display: none;
+    }
+}
+
+@media (hover: none), (pointer: coarse) {
+    .project-preview,
+    .chapter-rail {
+        display: none;
+    }
+}
+
+
+/* =========================================
+   15. ACCESSIBILITY
 ========================================= */
 
 @media (prefers-reduced-motion: reduce) {
@@ -2563,6 +2758,10 @@ a {
         animation-duration: 0.01ms !important;
         animation-iteration-count: 1 !important;
         transition-duration: 0.01ms !important;
+    }
+
+    .project-preview {
+        display: none;
     }
 
 }

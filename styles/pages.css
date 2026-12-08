@@ -1,0 +1,96 @@
+/* =========================================
+   ROUTE-SPECIFIC STYLES
+   About page layout and small route adjustments.
+========================================= */
+
+.about-page .about {
+    background-color: transparent;
+    padding-top: 60px;
+    padding-bottom: 100px;
+}
+
+.about-page .about-container {
+    position: relative;
+    z-index: 10;
+}
+
+.about-page .about-content-card {
+    background: rgba(23, 29, 40, 0.85);
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+    padding: 40px;
+    margin-bottom: 0;
+    grid-column: 1 / -1;
+    max-width: none;
+    width: 100%;
+}
+
+.about-page .about-content-card h2 {
+    text-align: center;
+}
+
+.about-page .about-content-card .section-label {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+/* APPROACH + IMAGE LAYOUT */
+
+.about-page .approach-and-image {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: start;
+    margin-top: 20px;
+}
+
+/* PROFILE IMAGE */
+
+.about-page .about-image {
+    position: relative;
+    z-index: 5;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    padding-top: 20px;
+}
+
+.about-page .about-image img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+    opacity: 0.55;
+    filter: grayscale(0.35) contrast(1.1);
+    mix-blend-mode: screen;
+    box-shadow:
+        0 0 40px rgba(139, 124, 255, 0.25),
+        0 0 80px rgba(87, 214, 181, 0.15);
+    transform: scale(0.95);
+    animation: moon-drift 10s ease-in-out infinite;
+}
+
+/* Fade the top edge of the image. */
+
+.about-page .about-image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background: linear-gradient(to bottom, transparent, #11151D);
+    pointer-events: none;
+    z-index: 1;
+}
+
+@keyframes moon-drift {
+    0%, 100% {
+        transform: scale(0.95) translateY(0);
+        opacity: 0.55;
+    }
+
+    50% {
+        transform: scale(1.02) translateY(-10px);
+        opacity: 0.65;
+    }
+}

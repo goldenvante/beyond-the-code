@@ -1,4 +1,14 @@
 
-
 #Ignore vscode AI rules
 .github\instructions\codacy.instructions.md
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Local tooling
+.vite/
+*.local
+npm-debug.log*
