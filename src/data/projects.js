@@ -4,8 +4,51 @@ export const asset = (path) => `${base}${path.replace(/^\//, '')}`;
 
 export const projects = [
     {
-        slug: 'battleship',
+        slug: 'software-license-consolidation',
         number: '01',
+        filter: 'application',
+        category: 'INTERNAL PROJECT',
+        name: 'Software License Consolidation',
+        title: 'Software License Consolidation',
+        summary: 'A Java application that consolidates Excel and CSV inventories into a unified Master Inventory.',
+        image: asset('assets/images/software-license-consolidation.svg'),
+        imageAlt: 'Abstract illustration of a Java application consolidating inventory records',
+        description: [
+            'Problem: inventory information is distributed across Excel and CSV files from different sources, with varying structures and information that needs to be brought together consistently.',
+            'Solution: this Java application consolidates the inventory information to generate a Master Inventory.',
+            'It automatically identifies the source of each file by its headers, reconciles users and enriches the records with a software license catalog.',
+            'The application reads its configuration from Config.xlsx, processes files placed in the Entrada/ folder and generates the resulting inventory in the Salida/ folder.'
+        ],
+        meta: [
+            { label: 'TECHNOLOGIES', value: 'Java 25 · Apache Maven · Apache POI · OpenCSV · FuzzyWuzzy · GraalVM Native Image · Log4j · JUnit · Excel · Office Suite' },
+            { label: 'FOCUS', value: 'Inventory consolidation · Source detection · User reconciliation · License catalog enrichment · Technical configuration' },
+            { label: 'WORK CONTEXT', value: 'Software License Consolidation · Internal application' }
+        ],
+        process: [
+            {
+                title: 'Handling different inventory sources',
+                body: 'Excel and CSV inventories may come from different sources and use different structures. The application reads these files and evaluates their headers to identify the source of each file automatically.'
+            },
+            {
+                title: 'Building the Master Inventory',
+                body: 'The identified records are consolidated into a Master Inventory. User reconciliation connects related inventory entries, and the software license catalog enriches each record with additional license information.'
+            },
+            {
+                title: 'Configuring file locations',
+                body: 'Config.xlsx defines the application configuration. Source files are placed in the Entrada/ folder, and the generated results are written to the Salida/ folder.'
+            },
+            {
+                title: 'Packaging and distribution',
+                body: 'The application can be distributed as a self-contained JAR. GraalVM Native Image is available as an optional process for generating a native Windows .exe that does not require Java on the destination machine.'
+            }
+        ],
+        liveUrl: null,
+        internalProject: true,
+        reflection: 'Organized data creates the foundation for clearer decisions and more reliable follow-up'
+    },
+    {
+        slug: 'battleship',
+        number: '02',
         filter: 'game',
         category: 'GAME',
         name: 'Battleship',
@@ -41,7 +84,7 @@ export const projects = [
     },
     {
         slug: 'weather-app',
-        number: '02',
+        number: '03',
         filter: 'application',
         category: 'APPLICATION',
         name: 'Weather App',
@@ -79,7 +122,7 @@ export const projects = [
     },
     {
         slug: 'todo-list',
-        number: '03',
+        number: '04',
         filter: 'application',
         category: 'APPLICATION',
         name: 'Todo List',
@@ -116,7 +159,7 @@ export const projects = [
     },
     {
         slug: 'menu-restaurant',
-        number: '04',
+        number: '05',
         filter: 'web-project',
         category: 'WEB PROJECT',
         name: 'Restaurant Menu',
@@ -153,7 +196,7 @@ export const projects = [
     },
     {
         slug: 'sign-page',
-        number: '05',
+        number: '06',
         filter: 'web-project',
         category: 'WEB PROJECT',
         name: 'Sign Page',

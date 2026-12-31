@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title description">
+  <title id="title">Software License Consolidation</title>
+  <description id="description">Abstract visualization of license records being organized into a unified database.</description>
+  <rect width="1200" height="675" fill="#11151D"/>
+  <g fill="none" stroke="#8B7CFF" stroke-width="2" opacity=".45">
+    <path d="M130 160h210v110H130zM130 330h210v110H130zM130 500h210v110H130z"/>
+    <path d="M860 160h210v110H860zM860 330h210v110H860zM860 500h210v110H860z"/>
+  </g>
+  <g fill="#F3F2EE" opacity=".9">
+    <circle cx="165" cy="195" r="7"/>
+    <circle cx="165" cy="365" r="7"/>
+    <circle cx="165" cy="535" r="7"/>
+    <circle cx="895" cy="195" r="7"/>
+    <circle cx="895" cy="365" r="7"/>
+    <circle cx="895" cy="535" r="7"/>
+  </g>
+  <g fill="none" stroke="#66D9B6" stroke-width="3" opacity=".75">
+    <path d="M340 215h160c80 0 80 125 160 125"/>
+    <path d="M340 385h160c80 0 80-45 160-45"/>
+    <path d="M340 555h160c80 0 80-215 160-215"/>
+  </g>
+  <g transform="translate(460 160)">
+    <rect width="280" height="355" rx="18" fill="#171C27" stroke="#8B7CFF" stroke-width="3"/>
+    <rect x="34" y="36" width="212" height="18" rx="9" fill="#8B7CFF" opacity=".8"/>
+    <g transform="translate(34 92)">
+      <rect width="212" height="48" rx="8" fill="#11151D" stroke="#3A4050"/>
+      <circle cx="26" cy="24" r="7" fill="#66D9B6"/>
+      <rect x="48" y="17" width="126" height="10" rx="5" fill="#F3F2EE" opacity=".55"/>
+    </g>
+    <g transform="translate(34 156)">
+      <rect width="212" height="48" rx="8" fill="#11151D" stroke="#3A4050"/>
+      <circle cx="26" cy="24" r="7" fill="#66D9B6"/>
+      <rect x="48" y="17" width="126" height="10" rx="5" fill="#F3F2EE" opacity=".55"/>
+    </g>
+    <g transform="translate(34 220)">
+      <rect width="212" height="48" rx="8" fill="#11151D" stroke="#3A4050"/>
+      <circle cx="26" cy="24" r="7" fill="#66D9B6"/>
+      <rect x="48" y="17" width="126" height="10" rx="5" fill="#F3F2EE" opacity=".55"/>
+    </g>
+  </g>
+  <g fill="none" stroke="#66D9B6" stroke-width="3" opacity=".75">
+    <path d="M740 340h120c80 0 80-125 160-125"/>
+    <path d="M740 340h120c80 0 80 45 160 45"/>
+    <path d="M740 340h120c80 0 80 215 160 215"/>
+  </g>
+</svg>

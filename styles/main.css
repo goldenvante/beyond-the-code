@@ -1836,6 +1836,17 @@ a {
     margin: 40px 0 0;
 }
 
+.internal-project-note {
+    color: var(--color-mint);
+    font-family: var(--font-mono);
+    font-size: 0.9rem;
+    letter-spacing: 1.2px;
+    text-align: center;
+    border: 1px solid var(--color-border);
+    border-radius: 999px;
+    padding: 14px 22px;
+}
+
 /* Animaciones de entrada para elementos de proyecto (se activan con .reveal.is-visible).
    El ocultado inicial lo aporta la clase .reveal que añade el JS; sin JS o con
    prefers-reduced-motion el contenido permanece visible. */

@@ -29,7 +29,9 @@ export default function ProjectPage() {
     usePageMeta({
         title: project ? `${project.title} | Beyond the Code` : '404 | Beyond the Code',
         description: project
-            ? `Explore ${project.name}, built as part of The Odin Project curriculum.`
+            ? project.internalProject
+                ? `Explore ${project.name}, an internal software development project completed during my internship.`
+                : `Explore ${project.name}, built as part of The Odin Project curriculum.`
             : 'Page not found — Beyond the Code Portfolio.'
     });
 
@@ -114,7 +116,13 @@ export default function ProjectPage() {
 
                 {/* LIVE VIEW */}
                 <div className="live-view-container">
-                    <a href={project.liveUrl} className="live-view">Live view</a>
+                    {project.liveUrl ? (
+                        <a href={project.liveUrl} className="live-view">Live view</a>
+                    ) : (
+                        <p className="internal-project-note">
+                            Internal project — no public demo
+                        </p>
+                    )}
                 </div>
 
                 {/* PROJECT REFLECTION */}

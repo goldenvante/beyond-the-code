@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://maferdevs.github.io/beyond-the-code/sitemap.xml
+Sitemap: https://goldenvante.github.io/beyond-the-code/sitemap.xml

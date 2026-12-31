@@ -1,7 +1,7 @@
 {
   "name": "Beyond the Code — Fernanda's Portfolio",
   "short_name": "Beyond the Code",
-  "description": "Fernanda's portfolio, a web developer specialized in HTML, CSS and JavaScript.",
+  "description": "Fernanda's portfolio, a full-stack developer building applications with React, Node.js, PostgreSQL and relational databases.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

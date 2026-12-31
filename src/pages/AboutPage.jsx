@@ -15,7 +15,7 @@ const REVEAL_SELECTOR = [
 export default function AboutPage() {
     usePageMeta({
         title: 'About Me | Beyond the Code',
-        description: 'About me — Fernanda, web developer. Learn about my background, experience and skills at Beyond the Code Portfolio.'
+        description: 'About Fernanda — Software Development & Networks Engineer specializing in full-stack development, APIs and relational databases.'
     });
 
     useReveal(REVEAL_SELECTOR);
@@ -54,16 +54,17 @@ export default function AboutPage() {
                                 <div className="about-text">
                                     <div className="about-description">
                                         <p>
-                                            I'm a frontend web developer focused on creating clean,
-                                            functional digital experiences with attention to detail.
-                                            My journey began with curiosity about how things work
-                                            and grew into a passion for building solutions with code.
+                                            I'm a Software Development &amp; Networks Engineer
+                                            focused on building full-stack applications.
+                                            I work across interfaces, APIs and data, with
+                                            an emphasis on relational databases.
                                         </p>
                                         <p>
-                                            I specialize in HTML, CSS and JavaScript, with an emphasis
-                                            on responsive design, accessibility and application logic.
-                                            I'm always learning new technologies and applying what I
-                                            learn to real projects.
+                                            I develop applications with React and Node.js,
+                                            integrate APIs and organize information through
+                                            PostgreSQL and relational database technologies.
+                                            I'm always learning and applying new tools to
+                                            real projects.
                                         </p>
                                     </div>
 
@@ -106,6 +107,11 @@ export default function AboutPage() {
                                         <p className="approach-label">EXPERIENCE</p>
                                         <ul className="timeline">
                                             <li>
+                                                <span className="date">Jul 2026-Jan 2027</span>
+                                                <h3>Software Development Intern — Sordo Madaleno</h3>
+                                                <p>License consolidation through data collection, cleaning, deduplication, organization and documentation.</p>
+                                            </li>
+                                            <li>
                                                 <span className="date">Present</span>
                                                 <h3>Frontend Developer (Personal Projects)</h3>
                                                 <p>Design and development of interactive web interfaces, browser-based applications and games using HTML, CSS and JavaScript.</p>
@@ -124,6 +130,14 @@ export default function AboutPage() {
                                             <span>HTML5</span>
                                             <span>CSS3</span>
                                             <span>JavaScript</span>
+                                            <span>React</span>
+                                            <span>Node.js</span>
+                                            <span>PostgreSQL</span>
+                                            <span>C++</span>
+                                            <span>C#</span>
+                                            <span>Python</span>
+                                            <span>SQL</span>
+                                            <span>MySQL</span>
                                             <span>Git &amp; GitHub</span>
                                             <span>Responsive Design</span>
                                             <span>Accessibility (a11y)</span>
